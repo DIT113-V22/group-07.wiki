@@ -24,7 +24,7 @@ For the project, we plan to create a game that raises awareness about high level
 
 [CI](https://github.com/DIT113-V22/group-07/milestone/7)
 
-[Sound](https://github.com/DIT113-V22/group-07/milestone/7)
+[Sound](https://github.com/DIT113-V22/group-07/milestone/4)
 
 
 
