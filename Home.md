@@ -20,11 +20,12 @@ For the project, we plan to create a game that raises awareness about high level
 
 [Camera](https://github.com/DIT113-V22/group-07/milestone/2)
 
-[Cleaning](https://github.com/DIT113-V22/group-07/milestone/1)
-
 [GG App](https://github.com/DIT113-V22/group-07/milestone/3)
 
 [CI](https://github.com/DIT113-V22/group-07/milestone/7)
+
+[Sound](https://github.com/DIT113-V22/group-07/milestone/7)
+
 
 
 
