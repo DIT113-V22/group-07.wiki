@@ -12,6 +12,8 @@ For the project, we plan to create a game that raises awareness about high level
 
 ## Milestones
 
+[Vehicle Mod](https://github.com/DIT113-V22/group-07/milestone/1)
+
 
 
 
