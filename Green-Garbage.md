@@ -16,6 +16,10 @@ For the project, we plan to create a game that raises awareness about high level
 
 [MQTT Broker](https://github.com/DIT113-V22/group-07/milestone/5)
 
+[Final Countdown](https://github.com/DIT113-V22/group-07/milestone/6)
+
+[Camera](https://github.com/DIT113-V22/group-07/milestone/2)
+
 
 
 
