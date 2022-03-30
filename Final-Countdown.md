@@ -11,3 +11,5 @@ Functional Requirements
 Non-Functional Requirements
 ---------------------------
 -The project documentation shall be in English.
+
+-The user manual will be reliable and accurate.
