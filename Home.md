@@ -14,7 +14,7 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 [Vehicle Mod](https://github.com/DIT113-V22/group-07/wiki/Modifiying-Truck)
 
-[MQTT Broker](https://github.com/DIT113-V22/group-07/milestone/5)
+[MQTT](https://github.com/DIT113-V22/group-07/wiki/MQTT---Broker-Connectivity)
 
 [Camera](https://github.com/DIT113-V22/group-07/milestone/2)
 
