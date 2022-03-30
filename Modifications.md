@@ -1,6 +1,6 @@
 Summary
 ---------
-Creating a custom modded vehicle in the form of a truck that has the ability to make objects disappear as it drives over them. Also creating custom objects that can be added to the environment.
+Creating a custom modded vehicle in the form of a truck that has the ability to make objects disappear as it drives over them. Also creating customised objects that can be added to the environment.
 
 Functional Requirements
 ------------------------
@@ -9,9 +9,8 @@ Functional Requirements
 
 -The user shall be able to make objects disappear.
 
--The world shall be scattered in objects that are organic waste, material waste and living organisms.
+-The world shall contain objects such as organic waste, material waste and living organisms.
 
--The world shall 
 Non-Functional Requirements
 ----------------------------
 -The vehicle will respond to the user's control and react within 1 second of the action.
