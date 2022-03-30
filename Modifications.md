@@ -1,16 +1,15 @@
 Summary
 ---------
-Creating a custom modded vehicle in the form of a truck that has the ability to make objects disappear as it drives over them. It will be controlled by the user via an app with manual control and semi-autonomous function.
+Creating a custom modded vehicle in the form of a truck that has the ability to make objects disappear as it drives over them. 
 
 Functional Requirements
 ------------------------
--The user shall be able to drive the vehicle in any direction.
-
--The user shall be able to stop the vehicle at any given time.
 
 -The user shall be able to drive over objects that are trash.
 
 -The user shall be able to drive in cruise control mode.
+
+-The user shall be able to make objects disappear.
 
 Non-Functional Requirements
 ----------------------------
