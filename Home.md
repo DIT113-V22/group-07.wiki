@@ -14,8 +14,6 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 [Camera](https://github.com/DIT113-V22/group-07/milestone/2)
 
-[CI](https://github.com/DIT113-V22/group-07/wiki/Continuous-Integration)
-
 [Final Countdown](https://github.com/DIT113-V22/group-07/wiki/Final-Countdown)
 
 [GG App](https://github.com/DIT113-V22/group-07/wiki/GG-App)
