@@ -1,6 +1,6 @@
 Summary
 --------------------------------------------------------------------------------------
-An app that gives the user full control over all functionalities of the vehicle with manual mode and cruise control mode. There will also be a speedometer, distance measure, camera feed and more!
+An app that gives the user full control over all functionalities of the vehicle with multiple modes of driving. There will also be a speedometer, distance measure, camera feed and more!
 
 Functional Requirements
 ------------------------------------------------------------------------------------
