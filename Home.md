@@ -18,11 +18,11 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 [GG App](https://github.com/DIT113-V22/group-07/wiki/GG-App)
 
+[Modifications](https://github.com/DIT113-V22/group-07/wiki/Modifications)
+
 [MQTT](https://github.com/DIT113-V22/group-07/wiki/MQTT---Broker-Connectivity)
 
 [Sound](https://github.com/DIT113-V22/group-07/wiki/Sound)
-
-[Modifications](https://github.com/DIT113-V22/group-07/wiki/Modifications)
 
 
 
