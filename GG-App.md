@@ -1,6 +1,6 @@
 Summary
 --------------------------------------------------------------------------------------
-An app that gives the user full control over all functionalities of the vehicle with manual mode and cruise control mode. The camera will give the user a clear view of the path they are going in order to enhance their view and not to miss any trash! There will also be a speedometer, distance measure.
+An app that gives the user full control over all functionalities of the vehicle with manual mode and cruise control mode. There will also be a speedometer, distance measure, camera feed and more!
 
 Functional Requirements
 ------------------------------------------------------------------------------------
