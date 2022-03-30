@@ -14,6 +14,4 @@ Functional Requirements
 
 Non-Functional Requirements
 -------------------------------------------------------------------------------
--The application shall have a clean design and user friendly interface. 
-
 -The application shall be supported on Android devices.
