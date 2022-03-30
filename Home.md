@@ -12,19 +12,21 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 ## Features
 
-[Vehicle Mod](https://github.com/DIT113-V22/group-07/wiki/Modifiying-Truck)
-
-[MQTT](https://github.com/DIT113-V22/group-07/wiki/MQTT---Broker-Connectivity)
-
 [Camera](https://github.com/DIT113-V22/group-07/milestone/2)
-
-[GG App](https://github.com/DIT113-V22/group-07/wiki/GG-App)
 
 [CI](https://github.com/DIT113-V22/group-07/wiki/Continuous-Integration)
 
+[Final Countdown](https://github.com/DIT113-V22/group-07/wiki/Final-Countdown)
+
+[GG App](https://github.com/DIT113-V22/group-07/wiki/GG-App)
+
+[MQTT](https://github.com/DIT113-V22/group-07/wiki/MQTT---Broker-Connectivity)
+
 [Sound](https://github.com/DIT113-V22/group-07/wiki/Sound)
 
-[Final Countdown](https://github.com/DIT113-V22/group-07/wiki/Final-Countdown)
+[Vehicle Mod](https://github.com/DIT113-V22/group-07/wiki/Modifiying-Truck)
+
+
 
 
 
