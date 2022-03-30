@@ -3,7 +3,7 @@
 
 
 
-# Welcome to Group 7, aka Green Garbage
+# Welcome to Green Garbage
 
 ## Introduction
 
