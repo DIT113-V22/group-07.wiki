@@ -8,6 +8,10 @@ Functional Requirements
 
 -The application shall be able to view the speed of the car. 
 
+-The user shall be able to drive the vehicle in any direction.
+
+-The user shall be able to stop the vehicle at any given time.
+
 -The application shall have a button which allows to the user to operate cruise control.
 
 -The application shall have a real time stream showing a broadcast of the vehicle.
