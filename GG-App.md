@@ -10,7 +10,7 @@ Functional Requirements
 
 -The application shall have a button which allows to the user to operate cruise control
 
--The application shall have a real time stream window showing a broadcast of the vehicle.
+-The application shall have a real time stream showing a broadcast of the vehicle.
 
 Non-Functional Requirements
 -------------------------------------------------------------------------------
