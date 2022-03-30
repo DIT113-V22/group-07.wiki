@@ -12,7 +12,7 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 ## Milestones
 
-[Vehicle Mod](https://github.com/DIT113-V22/group-07/milestone/1)
+[Vehicle Mod](https://github.com/DIT113-V22/group-07/wiki/Modifiying-Truck)
 
 [MQTT Broker](https://github.com/DIT113-V22/group-07/milestone/5)
 
