@@ -16,7 +16,7 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 [MQTT Broker](https://github.com/DIT113-V22/group-07/milestone/5)
 
-[Final Countdown](https://github.com/DIT113-V22/group-07/milestone/6)
+[Final Countdown] (https://github.com/DIT113-V22/group-07/wiki/Final-Countdown)
 
 [Camera](https://github.com/DIT113-V22/group-07/milestone/2)
 
