@@ -20,7 +20,7 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 [GG App](https://github.com/DIT113-V22/group-07/milestone/3)
 
-[CI](https://github.com/DIT113-V22/group-07/milestone/7)
+[CI](https://github.com/DIT113-V22/group-07/wiki/Continuous-Integration)
 
 [Sound](https://github.com/DIT113-V22/group-07/milestone/7)
 
