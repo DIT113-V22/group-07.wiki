@@ -24,7 +24,7 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 [Sound](https://github.com/DIT113-V22/group-07/wiki/Sound)
 
-[Vehicle Mod](https://github.com/DIT113-V22/group-07/wiki/Modifiying-Truck)
+[Vehicle Mod](https://github.com/DIT113-V22/group-07/wiki/Vehicle-Mod)
 
 
 
