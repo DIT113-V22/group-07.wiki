@@ -6,10 +6,10 @@ Functional Requirements
 --------------------------------------------------------------------------------------
 -The camera shall be able to broadcast a simple stream to the application where the car is heading.
 
--The camera shall identify the objects that are garbage and flash a signal.
+-The camera shall identify the objects that are garbage and indicate a signal to the user.
 
 Non-Functional Requirements
 --------------------------------------------------------------------------------------
--The quality of the image feed will be accurate and fast.
+-The quality of the image feed will be accurate and fast, min 30fps.
 
 -The camera will be consistent in identifying what is waste and what is not.
