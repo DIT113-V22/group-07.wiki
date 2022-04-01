@@ -10,6 +10,8 @@ Functional Requirements
 
 -The application will have all functioning buttons to operate the vehicle.
 
+-The controller shall be able to connect the controller and the app via the MQTT server.
+
 Non-Functional Requirements
 --------------------------------------------------------------------------------------
 -All commands sent will be consistent and only require the user to press each button once.
