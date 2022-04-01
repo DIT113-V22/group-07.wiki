@@ -1,6 +1,6 @@
 Summary
 --------------------------------------------------------------------------------------
-
+The mechanism of a game in order to implement all the tasks needed for it to work.
 
 Functional Requirements
 --------------------------------------------------------------------------------------
