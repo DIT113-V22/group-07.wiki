@@ -18,6 +18,8 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 [GG App](https://github.com/DIT113-V22/group-07/wiki/GG-App)
 
+[GG App Design](https://github.com/DIT113-V22/group-07/wiki/GG-App-Design)
+
 [Modifications](https://github.com/DIT113-V22/group-07/wiki/Modifications)
 
 [MQTT](https://github.com/DIT113-V22/group-07/wiki/MQTT---Broker-Connectivity)
