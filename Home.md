@@ -16,6 +16,8 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 [Final Countdown](https://github.com/DIT113-V22/group-07/wiki/Final-Countdown)
 
+[Game Logic](https://github.com/DIT113-V22/group-07/wiki/Game-logic)
+
 [GG App](https://github.com/DIT113-V22/group-07/wiki/GG-App)
 
 [GG App Design](https://github.com/DIT113-V22/group-07/wiki/GG-App-Design)
