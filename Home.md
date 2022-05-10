@@ -13,7 +13,7 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 See our progress in our sprint demos. 
 
-📺 [Print demo material](https://github.com/DIT113-V22/group-07/wiki/Sprint-demo-material)
+📺 [Print demo material](https://github.com/DIT113-V22/group-07/wiki/Sprint-demo-material:)
 
 ## Features
 
