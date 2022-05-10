@@ -1,1 +1,0 @@
-<img width="171" alt="Skärmavbild 2022-04-22 kl  22 31 26" src="https://user-images.githubusercontent.com/91566171/167724139-9d398640-5482-454a-82e2-a0f57bb8d9b3.png">
