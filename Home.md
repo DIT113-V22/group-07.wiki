@@ -18,15 +18,16 @@ See our progress in our sprint demos. 📺 [Print demo material](https://github.
 ***
 
 
-### Team
+## Team:
 
 Meet the team! 👩🏻‍💻 [Project team](https://github.com/DIT113-V22/group-07/wiki/Group-presentation)
 
 ### Communication & meeting plan
 
 📇 [Team agreement](https://github.com/DIT113-V22/group-07/wiki/Communication-&-meeting-plan)
+***
 
-## Features
+## Features:
 
 [Camera](https://github.com/DIT113-V22/group-07/milestone/2)
 
