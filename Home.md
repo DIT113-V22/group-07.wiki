@@ -20,11 +20,9 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 ## Team:
 
-Meet the team! 👩🏻‍💻 [Project team](https://github.com/DIT113-V22/group-07/wiki/Group-presentation)
+🔹 Meet the team! 👩🏻‍💻 [Project team](https://github.com/DIT113-V22/group-07/wiki/Group-presentation)
 
-### Communication & meeting plan
-
-📇 [Team agreement](https://github.com/DIT113-V22/group-07/wiki/Communication-&-meeting-plan)
+🔹 Communication & meeting plan 📇 [Team agreement](https://github.com/DIT113-V22/group-07/wiki/Communication-&-meeting-plan)
 ***
 
 ## Features:
