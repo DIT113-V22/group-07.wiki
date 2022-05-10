@@ -20,7 +20,6 @@ The in-app camera which transmits a live feed via the vehicle, will assist in vi
 ***
 ## 🏁 Final Countdown
 
-
 **Summary**
 
 This will be the process of organising all the documents, testing and finalising the product.
