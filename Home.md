@@ -9,6 +9,12 @@
 
 A world where there is trash lingering all over our streets, nature and homes. Imagine a simulated zone where you can roam around collecting the bad trash and leaving the good for nature behind. We plan to create a vehicle that can collect waste whilst educating the user about what impact it has, what waste we can leave in nature and what we should not!
 
+## Team
+
+Meet the team! 
+
+👩🏻‍💻 [Project team](https://github.com/DIT113-V22/group-07/wiki/Group-presentation)
+
 ## Progress
 
 See our progress in our sprint demos. 
