@@ -26,7 +26,7 @@ Meet the team! 👩🏻‍💻 [Project team](https://github.com/DIT113-V22/grou
 
 📇 [Team agreement](https://github.com/DIT113-V22/group-07/wiki/Communication-&-meeting-plan)
 
-### Features
+## Features
 
 [Camera](https://github.com/DIT113-V22/group-07/milestone/2)
 
