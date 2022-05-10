@@ -1,6 +1,6 @@
+<img width="550" alt="GG_logo" src="https://user-images.githubusercontent.com/91566171/167687486-58728f32-b9b0-404c-940a-92c4faaba427.png">
 
-<img width="427" alt="Skärmavbild 2022-03-29 kl  14 50 54" src="https://user-images.githubusercontent.com/91566171/160615247-e6cf88ef-c0f4-4e56-a4f9-b8a3e1d24525.png">
-
+***
 
 
 # Welcome to Green Garbage
