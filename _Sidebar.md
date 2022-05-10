@@ -1,3 +1,1 @@
-
-![garbageTruck_SW](https://user-images.githubusercontent.com/91566171/167723925-40d71824-200e-452c-bbbd-ccb7bbfbfe1e.png)
-
+<img width="171" alt="Skärmavbild 2022-04-22 kl  22 31 26" src="https://user-images.githubusercontent.com/91566171/167724139-9d398640-5482-454a-82e2-a0f57bb8d9b3.png">
