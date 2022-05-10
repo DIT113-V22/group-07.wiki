@@ -1,3 +1,12 @@
+## Brainstorming session for project scope (2022-03-25)
+<img width="500" alt="Skärmavbild 2022-05-11 kl  00 02 36" src="https://user-images.githubusercontent.com/91566171/167729299-c95b7c15-75f9-4874-a385-3b0787354f36.png">
+
+## Adding Garbage truck (from https://www.kenney.nl/assets/car-kit) to Godot Engine (2022-04-13)
+<img width="500" src="https://user-images.githubusercontent.com/91566171/167729615-77a6d1b1-1403-410d-8c0a-1301f85d02a0.png">
+
+## UX layout in Figma, for GG app (2022-04-20)
+<img width="500" alt="Skärmavbild 2022-05-10 kl  22 47 07" src="https://user-images.githubusercontent.com/91566171/167728714-759e1ec8-c3a5-441d-a403-8beba0c8cdf4.png">
+
 ## First version of GG app in AndroidStudio (2022-04-20)
 <img width="500" alt="GG_AndroidStudio_2022-04-20" src="https://user-images.githubusercontent.com/91566171/167721504-2cc308a6-cdaf-45f0-9125-2a4c1aadcbb7.png">
 
