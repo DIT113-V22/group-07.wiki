@@ -24,5 +24,13 @@ Source from https://www.kenney.nl/assets/car-kit)
 ## Working drawer in Android Studio (2022-05-05)
 <img width="250" alt="Skärmavbild 2022-05-05 kl  02 00 11" src="https://user-images.githubusercontent.com/91566171/167777391-699ba3e4-2cc4-4412-b766-e408b464b068.png">
 
+## Displaying text related to objects when truck interacts with them (2022-05-05)
+
+https://user-images.githubusercontent.com/102183756/167804147-b58fdcfd-2144-4c82-b006-64c874287e72.mp4
+
+https://user-images.githubusercontent.com/102183756/167803794-a6d8a078-5fa4-4a8e-839e-5f2aa3765e21.mp4
+
+
 ## Working mail link in Android Studio (2022-05-09)
 <img src="https://user-images.githubusercontent.com/91566171/167779271-6052f3d7-cc43-45b1-bc57-6e9003ae394a.gif" width="250"/>
+
