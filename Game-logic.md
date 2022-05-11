@@ -14,7 +14,7 @@ Non-Functional Requirements
 - The game shall illustrate the content concise and precise and related to that particular object. 
 
 --------------------------------------------------------------------------------------
-Implementation:
+**Implementation:**
 
 https://user-images.githubusercontent.com/102183756/167816280-30cdad42-f8e7-4e7e-a315-3a9cc4b15dbc.mp4
 
