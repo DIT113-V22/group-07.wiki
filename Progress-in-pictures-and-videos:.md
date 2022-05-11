@@ -25,7 +25,7 @@ Source from https://www.kenney.nl/assets/car-kit)
 <img width="250" alt="Skärmavbild 2022-05-05 kl  02 00 11" src="https://user-images.githubusercontent.com/91566171/167777391-699ba3e4-2cc4-4412-b766-e408b464b068.png">
 
 ## Displaying text related to objects when truck interacts with them (2022-05-05)
-[Watch video here!](https://user-images.githubusercontent.com/102183756/167818497-c19df95f-e57a-4365-a85e-f007ef08f4ee.mp4)
+[![image](https://user-images.githubusercontent.com/102183756/167818880-2ccc70ab-93c6-470b-99ec-56ac711d30e6.png)Click here to play video!](https://user-images.githubusercontent.com/102183756/167818497-c19df95f-e57a-4365-a85e-f007ef08f4ee.mp4)
 ![image](https://user-images.githubusercontent.com/102183756/167818880-2ccc70ab-93c6-470b-99ec-56ac711d30e6.png)
 
 ## Working mail link in Android Studio (2022-05-09)
