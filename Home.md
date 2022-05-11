@@ -8,6 +8,8 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 ## Progress:
 
+🔹 TODO 📝 [Check list](https://github.com/DIT113-V22/group-07/wiki/TODO:)
+
 🔹 See progress in our sprint demos. 📺 [Print demo material](https://github.com/DIT113-V22/group-07/wiki/Sprint-demo-material:)
 
 🔹 Development progress in pictures: 📸 [Screenshots](https://github.com/DIT113-V22/group-07/wiki/Progress-in-pictures:)
