@@ -12,3 +12,15 @@ Non-Functional Requirements
 --------------------------------------------------------------------------------------
 - The game shall have an appropriate font and color to display the text.
 - The game shall illustrate the content concise and precise and related to that particular object. 
+
+--------------------------------------------------------------------------------------
+Implementation:
+
+
+
+
+
+https://user-images.githubusercontent.com/102183756/167808512-5bcb59a1-ac49-4c81-b2d4-ad2046d5aea8.mp4
+
+
+
