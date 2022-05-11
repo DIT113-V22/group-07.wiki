@@ -26,7 +26,7 @@ Source from https://www.kenney.nl/assets/car-kit)
 
 ## Displaying text related to objects when truck interacts with them (2022-05-05)
 
-<video src='https://user-images.githubusercontent.com/102183756/167804147-b58fdcfd-2144-4c82-b006-64c874287e72.mp4' width=180/>
+<video src="https://user-images.githubusercontent.com/102183756/167804147-b58fdcfd-2144-4c82-b006-64c874287e72.mp4" width= "180"/>
 
 https://user-images.githubusercontent.com/102183756/167804147-b58fdcfd-2144-4c82-b006-64c874287e72.mp4
 
