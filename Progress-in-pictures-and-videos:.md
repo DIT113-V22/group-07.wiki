@@ -39,3 +39,7 @@ Source from https://www.kenney.nl/assets/car-kit)
 ## Database addition in Android Studio (2022-05-11)
 <img width="500" alt="Skärmavbild 2022-05-11 kl  12 14 46" src="https://user-images.githubusercontent.com/91566171/167827139-5bce971d-71c5-4a8a-97fe-e757f1d31e92.png">
 
+## Speedomter displayed in km/h, speedometer icon added (2022-05-05)
+<img width="308" alt="image" src="https://user-images.githubusercontent.com/102141705/167850948-88c27509-2327-41aa-90bd-ea7fa3bba8e2.png">
+
+
