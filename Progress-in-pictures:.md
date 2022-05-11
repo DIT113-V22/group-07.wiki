@@ -24,3 +24,5 @@ Source from https://www.kenney.nl/assets/car-kit)
 ## Working drawer in Android Studio (2022-05-05)
 <img width="250" alt="Skärmavbild 2022-05-05 kl  02 00 11" src="https://user-images.githubusercontent.com/91566171/167777391-699ba3e4-2cc4-4412-b766-e408b464b068.png">
 
+## Working mail link in Android Studio (2022-05-09)
+<img src="https://user-images.githubusercontent.com/91566171/167779271-6052f3d7-cc43-45b1-bc57-6e9003ae394a.gif" width="250"/>
