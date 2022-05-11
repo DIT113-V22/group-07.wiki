@@ -15,6 +15,10 @@ Source from https://www.kenney.nl/assets/car-kit)
 ## Working customised world in Godot Engine (2022-04-22)
 <img width="500" alt="Screenshot_2022-04-22" src="https://user-images.githubusercontent.com/91566171/167721664-68338505-8a49-4bda-a028-a79b69af4ab4.png">
 
+## Working navigation between fragments in Android Studio (2022-04-26)
+<img width="500" alt="Skarmavbild_2022-04-26_kl _19 09 52" src="https://user-images.githubusercontent.com/91566171/167829628-202a4153-41d3-4fbb-8c22-31908e58ca5f.png">
+
+
 ## Connected camera view in GG app with new game screen (2022-05-02)
 <img width="250" alt="Skarmavbild_2022-05-02" src="https://user-images.githubusercontent.com/91566171/167722475-05b203ac-7b1b-4d21-b9d8-19d12a34dadb.png">
 
