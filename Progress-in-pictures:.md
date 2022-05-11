@@ -1,7 +1,9 @@
 ## Brainstorming session for project scope (2022-03-25)
 <img width="500" alt="Skärmavbild 2022-05-11 kl  00 02 36" src="https://user-images.githubusercontent.com/91566171/167729299-c95b7c15-75f9-4874-a385-3b0787354f36.png">
 
-## Adding Garbage truck (from https://www.kenney.nl/assets/car-kit) to Godot Engine (2022-04-13)
+## Adding Garbage truck to Godot Engine (2022-04-13)
+Source from https://www.kenney.nl/assets/car-kit)
+
 <img width="500" src="https://user-images.githubusercontent.com/91566171/167729615-77a6d1b1-1403-410d-8c0a-1301f85d02a0.png">
 
 ## UX layout in Figma, for GG app (2022-04-20)
@@ -16,5 +18,9 @@
 ## Connected camera view in GG app with new game screen (2022-05-02)
 <img width="250" alt="Skarmavbild_2022-05-02" src="https://user-images.githubusercontent.com/91566171/167722475-05b203ac-7b1b-4d21-b9d8-19d12a34dadb.png">
 
-## Working dialog plugin in Godot Engine (2022-05-03
+## Working dialog plugin in Godot Engine (2022-05-03)
 <img width="500" src="https://user-images.githubusercontent.com/91566171/167722630-e02093aa-b23e-4221-9a2a-dbc463cf39fb.png">
+
+## Working drawer in Android Studio (2022-05-05)
+<img width="250" alt="Skärmavbild 2022-05-05 kl  02 00 11" src="https://user-images.githubusercontent.com/91566171/167777391-699ba3e4-2cc4-4412-b766-e408b464b068.png">
+
