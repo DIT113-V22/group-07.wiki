@@ -4,7 +4,7 @@ To present the game in a way that the user gets the maximum entertainment in add
 
 Functional Requirements
 --------------------------------------------------------------------------------------
-- The game shall display the text on the screen how navigations work.
+- The game shall display the text about how navigations work on the screen.
 - The game shall show educational context while interacting with trash or waste.
 - The text shall either disappear by itself or prompt to press any key to close it.
 
