@@ -42,5 +42,5 @@ Source from https://www.kenney.nl/assets/car-kit)
 ## Database addition in Android Studio (2022-05-11)
 <img width="500" alt="Skärmavbild 2022-05-11 kl  12 14 46" src="https://user-images.githubusercontent.com/91566171/167827139-5bce971d-71c5-4a8a-97fe-e757f1d31e92.png">
 
-## Updated game screen (+ Distance) (2022-05-13)
+## Updated game screen (+ Distance) and background music (2022-05-13)
 <img width="308" alt="image" src="https://user-images.githubusercontent.com/91566171/168258591-36ddc44a-42f3-4303-b4e4-2ee629ea7734.png">
