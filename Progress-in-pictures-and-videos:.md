@@ -44,3 +44,7 @@ Source from https://www.kenney.nl/assets/car-kit)
 
 ## Updated game screen (+ Distance) and background music (2022-05-13)
 <img width="308" alt="image" src="https://user-images.githubusercontent.com/91566171/168258591-36ddc44a-42f3-4303-b4e4-2ee629ea7734.png">
+
+## Review application screen added (2022-05-16)
+<img width="308" alt="image" src="https://user-images.githubusercontent.com/102141705/168563428-c7d5f571-44ca-4c8e-8e75-7bd8e320b10a.png">
+<img width="310" alt="image" src="https://user-images.githubusercontent.com/102141705/168563629-9d90ebcb-d4b8-467e-adf7-bdd07f88344c.png">
