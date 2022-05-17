@@ -1,4 +1,6 @@
+<p align="center">
 <img width="550" alt="GG_logo" src="https://user-images.githubusercontent.com/91566171/167687486-58728f32-b9b0-404c-940a-92c4faaba427.png">
+</p>
 
 ***
 
