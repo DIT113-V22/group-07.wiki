@@ -1,22 +1,33 @@
-## GARBAGE TRUCK Source:
+### GARBAGE TRUCK Source:
 
 <img width="70" src="https://user-images.githubusercontent.com/91566171/168888859-12363db4-6d77-4f83-9af1-c1130cf7bb5d.png">
 <a href="https://www.kenney.nl/assets/car-kit">Garbage car kit by Kenny</a>
 
 
-## ANIMATION Source:
+***
+
+### ANIMATION Source:
 
 <a href="https://lottiefiles.com/67230-trophy-winner">Trophy winner by Ronit Paul</a>
 
-## AVATAR Source:
+***
+
+
+### AVATAR Source:
 
 <a href="https://getavataaars.com/">Avataaars generator</a>
 
-## MUSIC Source:
+***
+
+
+### MUSIC Source:
 
 <a href="https://www.bensound.com/bensound-music/bensound-ukulele.mp3">Ukulele by Bensound music</a>
 
-## IMAGE /VECTOR Source:
+***
+
+
+### IMAGE /VECTOR Source:
 
 <img width="30" src="https://user-images.githubusercontent.com/91566171/168877861-90f43dcb-a4ce-428a-9087-ed0ce8f8d0bf.png">
 
@@ -36,9 +47,12 @@
 <a href="https://www.pngwing.com/en/free-png-ztidf/download">Trash by Pngwing</a>
 
 
-## TEXT Source:
+***
 
-### Recycling information text
+
+### TEXT Source:
+
+**Recycling information text**
 Retrieved 2021-05-17
 * <a href="https://www.sopor.nu/en/sort-recycle/food-waste/">Food waste</a>
 * <a href="https://www.sopor.nu/en/sort-recycle/packaging/glass-packaging/">Glass</a>
@@ -46,7 +60,7 @@ Retrieved 2021-05-17
 * <a href="https://www.sopor.nu/en/sort-recycle/packaging/paper-packaging//">Paper</a>
 * <a href="https://www.sopor.nu/en/sort-recycle/packaging/plastic-packaging//">Plastic</a>
 
-### The Sustainable Development Goals (SDGS)
+**The Sustainable Development Goals (SDGS)**
 Retrieved 2021-05-01 
 * <a href="https://sdgs.un.org/goals/goal12/">Text</a>
 * <a href="https://www.un.org/sustainabledevelopment/news/communications-material/">Logos</a>
