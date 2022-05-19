@@ -1,12 +1,14 @@
 Summary
 --------------------------------------------------------------------------------------
-An app that gives the user...
+An app that gives the user clear understanding on how to use that app and provide icons that support the navigation within. 
 
 Functional Requirements
 ------------------------------------------------------------------------------------
 -The application shall follow design from Figma. (https://www.figma.com/file/cR7ygTGmUTop9I8AJuhddh/Figma-Mobile-Design?node-id=2%3A42)
 
 -The user shall be able to easy understand and move within the app.
+
+-The user shall be given icons/symbols to clarify text in app. 
 
 -The application shall use color codes:
 
