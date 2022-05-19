@@ -29,7 +29,7 @@ Source from https://www.kenney.nl/assets/car-kit)
 <img width="250" alt="Skärmavbild 2022-05-05 kl  02 00 11" src="https://user-images.githubusercontent.com/91566171/167777391-699ba3e4-2cc4-4412-b766-e408b464b068.png">
 
 ## Speedomter displayed in km/h, speedometer icon added (2022-05-05)
-<img width="308" alt="image" src="https://user-images.githubusercontent.com/102141705/167850948-88c27509-2327-41aa-90bd-ea7fa3bba8e2.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/102141705/167850948-88c27509-2327-41aa-90bd-ea7fa3bba8e2.png">
 
 ## Displaying text related to objects when truck interacts with them (2022-05-05)
 <img src="https://user-images.githubusercontent.com/102183756/167818880-2ccc70ab-93c6-470b-99ec-56ac711d30e6.png" width="500"/>
@@ -43,8 +43,16 @@ Source from https://www.kenney.nl/assets/car-kit)
 <img width="500" alt="Skärmavbild 2022-05-11 kl  12 14 46" src="https://user-images.githubusercontent.com/91566171/167827139-5bce971d-71c5-4a8a-97fe-e757f1d31e92.png">
 
 ## Updated game screen (+ Distance) and background music (2022-05-13)
-<img width="308" alt="image" src="https://user-images.githubusercontent.com/91566171/168258591-36ddc44a-42f3-4303-b4e4-2ee629ea7734.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/91566171/168258591-36ddc44a-42f3-4303-b4e4-2ee629ea7734.png">
 
 ## Review application screen added (2022-05-16)
-<img width="308" alt="image" src="https://user-images.githubusercontent.com/102141705/168563428-c7d5f571-44ca-4c8e-8e75-7bd8e320b10a.png">
-<img width="310" alt="image" src="https://user-images.githubusercontent.com/102141705/168563629-9d90ebcb-d4b8-467e-adf7-bdd07f88344c.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/102141705/168563428-c7d5f571-44ca-4c8e-8e75-7bd8e320b10a.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/102141705/168563629-9d90ebcb-d4b8-467e-adf7-bdd07f88344c.png">
+
+## Educational context added to intro screen (PopUp/ScrollView)(2022-05-18)
+<img width="250" alt="Skärmavbild 2022-05-19 kl  18 12 30" src="https://user-images.githubusercontent.com/91566171/169348609-50e2809d-825b-40fe-9a4a-73dd36e4b78a.png">
+<img width="250" alt="Skärmavbild 2022-05-19 kl  18 12 49" src="https://user-images.githubusercontent.com/91566171/169348643-37e93150-00ea-465a-83ea-c549145abcb7.png">
+
+## Save game and add to leaderboard (2022-05-19)
+<img width="250" alt="Skärmavbild 2022-05-19 kl  08 21 08" src="https://user-images.githubusercontent.com/91566171/169349058-d1439e03-e361-46cb-9b43-e050e5be8d1c.png">
+
