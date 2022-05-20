@@ -53,6 +53,12 @@ Source from https://www.kenney.nl/assets/car-kit)
 <img width="250" alt="Skärmavbild 2022-05-19 kl  18 12 30" src="https://user-images.githubusercontent.com/91566171/169348609-50e2809d-825b-40fe-9a4a-73dd36e4b78a.png">
 <img width="250" alt="Skärmavbild 2022-05-19 kl  18 12 49" src="https://user-images.githubusercontent.com/91566171/169348643-37e93150-00ea-465a-83ea-c549145abcb7.png">
 
+## Added joystick (2022-05-19)
+<img width="250" alt="Skärmavbild 2022-05-19 kl  08 21 08" src="https://user-images.githubusercontent.com/91566171/169488132-1612728e-1d4c-4bf4-9b1c-186d7bafe029.png">
+
 ## Save game and add to leaderboard (2022-05-19)
-<img width="250" alt="Skärmavbild 2022-05-19 kl  08 21 08" src="https://user-images.githubusercontent.com/91566171/169349058-d1439e03-e361-46cb-9b43-e050e5be8d1c.png">
+<img width="250" alt="Skärmavbild 2022-05-19 kl  08 21 08" src="https://user-images.githubusercontent.com/91566171/169487947-4a55b8c6-85fa-4b39-8fe0-06863a921472.png">
+
+## Leaderboard (2022-05-20)
+<img width="250" src="https://user-images.githubusercontent.com/91566171/169488290-2ed9b40f-4d5f-4081-b221-bfbe084151e9.png">
 
