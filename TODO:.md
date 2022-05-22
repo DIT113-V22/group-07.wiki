@@ -57,9 +57,9 @@
 
 ### 21th May
 
-- [ ] Create stories for sprint #4
+- [x] Create stories for sprint #4
 
-- [ ] Sprint #3 demo material
+- [x] Sprint #3 demo material
 
 ### 28th May
 
