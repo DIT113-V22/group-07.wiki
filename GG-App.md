@@ -18,7 +18,9 @@ Functional Requirements
 
 -The application shall have an interactive GUI.
 
--The application shall be able to view the speed of the car. 
+-The application shall be able to view the speed of the car.
+
+-The user shall be able to scan the QR-code. (Out of Scope Dated: 2022-05-20)
 
 Non-Functional Requirements
 -------------------------------------------------------------------------------
