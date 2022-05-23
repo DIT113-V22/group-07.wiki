@@ -22,6 +22,8 @@ Functional Requirements
 
 -The user shall be able to scan the QR-code. (Out of Scope Dated: 2022-05-20)
 
+-The user shall be able to switch on/off obstacle avoiding.
+
 Non-Functional Requirements
 -------------------------------------------------------------------------------
 -The application shall be supported on Android devices.
