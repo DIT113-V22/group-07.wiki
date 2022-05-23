@@ -59,6 +59,9 @@
 
 - [x] Sprint #3 demo material
 
+* [Demo slide](https://github.com/DIT113-V22/group-07/wiki/Sprint-demo-material:)
+
+
 ***
 
 ### 28th May
