@@ -53,6 +53,11 @@ Source from https://www.kenney.nl/assets/car-kit)
 <img width="250" alt="Skärmavbild 2022-05-19 kl  18 12 30" src="https://user-images.githubusercontent.com/91566171/169348609-50e2809d-825b-40fe-9a4a-73dd36e4b78a.png">
 <img width="250" alt="Skärmavbild 2022-05-19 kl  18 12 49" src="https://user-images.githubusercontent.com/91566171/169348643-37e93150-00ea-465a-83ea-c549145abcb7.png">
 
+## QR-code Scanner (2022-05-19)
+<img width="250" alt="Skärmavbild 2022-05-19 kl  08 21 08" src="https://user-images.githubusercontent.com/102183756/169782948-78a9128c-75e3-4fff-addc-7093a8bd85da.png">
+[Click to play video!](https://user-images.githubusercontent.com/102183756/169783348-b81c5384-b66f-4ef7-a00b-105e71879185.mp4)
+
+
 ## Added joystick (2022-05-19)
 <img width="250" alt="Skärmavbild 2022-05-19 kl  08 21 08" src="https://user-images.githubusercontent.com/91566171/169488132-1612728e-1d4c-4bf4-9b1c-186d7bafe029.png">
 
