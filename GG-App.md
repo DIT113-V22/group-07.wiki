@@ -8,6 +8,8 @@ Functional Requirements
 
 -The user shall be able to drive the vehicle in any direction.
 
+-The user shall be able to see blinking icon while vehicle is in reverse mode.
+
 -The user shall be able to drive in cruise control mode.
 
 -The user shall be able to stop the vehicle at any given time.
@@ -22,5 +24,5 @@ Non-Functional Requirements
 -------------------------------------------------------------------------------
 -The application shall be supported on Android devices.
 
--The application shall have a clean design, user friendly interface and a visually pleasing colours.
+-The application shall have a clean design, user friendly interface and a visually pleasing colors.
 
