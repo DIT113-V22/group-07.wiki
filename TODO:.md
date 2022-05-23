@@ -53,13 +53,13 @@
 
 * [Demo slide](https://github.com/DIT113-V22/group-07/wiki/Sprint-demo-material:)
 
-***
-
 ### 21th May
 
 - [x] Create stories for sprint #4
 
 - [x] Sprint #3 demo material
+
+***
 
 ### 28th May
 
