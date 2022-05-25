@@ -6,7 +6,9 @@ Functional Requirements
 --------------------------------------------------------------------------------------
 - The game shall display the text about how navigations work on the screen.
 - The game shall show educational context while interacting with trash or waste.
-- The text shall either disappear by itself or prompt to press any key to close it.
+- The game shall display the text to help user if they got stuck.
+- The game shall display the text if user is about to collide trees or other creatures (animals).
+- The text shall either disappear by itself or have icon to close it or prompt to press any key to close it.
 
 Non-Functional Requirements
 --------------------------------------------------------------------------------------
