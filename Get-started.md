@@ -6,6 +6,8 @@ Mosquitto MQTT can be downloaded [here](https://mosquitto.org/download/).
 
 Android Studio can be downloaded [here](https://developer.android.com/studio).
 
+GreenGarbage modified world can be downloaded [here](...)
+
 ## Guide
 
 ### Android Studio
@@ -16,7 +18,10 @@ Android Studio can be downloaded [here](https://developer.android.com/studio).
 Once the system image has been downloaded, press "Next" and then on the next page press "Finish".
 
 ### Modding and SMCE
-1. Start SMCE Godot. Press the plus symbol. Select "Add New". Locate the "group-07" folder, open it and then go in to the folder named "arduino" and then in to the folder named "smartcar". From here you select the file named "smartcar.ino" and press "Open". You then select the file path and press the "Select" button. You now press the "Compile" button. Once compilation is completed, you press "Start". 
+1. Windows users: press windows symbol + R. Type %appdata% and press enter. Locate Godot\app_userdata\SMCE\mods and copy paste the PCK file in here.
+   Mac users:
+2. Start SMCE Godot. Press the plus symbol. Select "Add New". Locate the "group-07" folder, open it and then go in to the folder named "arduino" and then in to the folder named "smartcar". From here you select the file named "smartcar.ino" and press "Open". You then select the file path and press the "Select" button. You now press the "Compile" button. Once compilation is completed, you press "Start". 
+3. Load the modified green garbage world by clicking in the top left corner inside SMCE Godot and you will see the world option. Instead of playground/Playground choose example/Example.
 
 ### MQTT Broker
 1. Run the command prompt (may need to run as administrator) and type "net start mosquitto" and then press enter.
