@@ -1,0 +1,57 @@
+## Home screen
+*Picture of home screen*
+In this screen you can press the hamburger menu to the top left of the screen (or slide your finger from left to right) to access the navigation drawer.
+You can toggle music on and off by pressing the music note to the top left of the screen. 
+You can also press "START" to go to the next screen.
+
+## Navigation drawer
+*Picture of navigation drawer* 
+From here you can navigate to four different screens as will be shown below: "About us", "Uns Sustainable Development", "Contact us", "Users reviews".
+
+## About us
+*Picture of about us screen*
+In this screen you can read about our project and if you press "GITHUB - GROUP 7" a browser will open and you will be directed to our github repository.
+
+## UNs Sustainable Development
+*Picture of UNs Sustainable Development*
+In this screen you can read about UNs Sustainable Development Gaol 12. If you press on the button which reads "Read more: UNs SDGS - Goal 12" a browser will open and you will be directed to a website belonging to the United Nations which provides information related to Goal number 12.
+
+## Contact us
+*Picture of Contact us page*
+In this screen you can see cartoon-like images of the developers involved in making this project along with names and e-mail adresses. If you press on one of the e-mail adresses with Gmail installed on your device, this will prompt Gmail to open a new e-mail with the selected e-mail listed as the recipient.
+
+## Users reviews
+*Picture of Users reviews*
+In this page you can see some of the reviews that users have submitted. You will see their username a long with the review (review scores range from 1 to 5).
+
+## Introduction screen
+*Picture of introduction screen*
+In this screen you can choose "PLAY" to move on to the next screen where you will be playing the game.
+If you select one of the icons (Food Waste, Glass, Metal, Plastic, Paper) this will prompt a pop-up to appear which contains information as to how to recycle the relevant item.
+As is the case in all screens, you can toggle the music on and off by clicking on the music note in the top right corner of the screen.
+You can also choose to navigate to the previous screen by pressing the arrow in the top left section of the screen.
+
+## Game screen
+*Picture of game screen*
+In the top section of the screen you will be able to see the truck from a third person view.
+Right below this to the left you can toggle "Avoid Obstacle" on and off. If you have this on it will automatically stop and turn if you get too close to an obstacle. If it is turned off you may crash in to obstacles!
+Immediately to the right of "Avoid Obstacle" is the blinkers which blink if the truck is moving backwards. 
+To the right of the blinkers you can press "Save" to navigate to the next screen where you can save your progress.
+Below these you will be able to see the speed of the truck measured in kilometers per hour, the distance measured in meters and how many pieces of garbage you have collected. How much garbage you have collected will in the coming screens be referred to as points.
+You will also see navigation buttons which allow you to drive forward, backwards, left and right.
+As is the case in all screens, you can toggle the music on and off by clicking on the music note in the top right corner of the screen.
+You can also choose to navigate to the previous screen by pressing the arrow in the top left section of the screen.
+
+## Summary screen
+*Picture of summary screen*
+In this page you can save your progress, which essentially means saving the distance and points a long with a name and review that you need to type in.
+The name can be no longer than 5 letters and the review has to be a number between 1 and 5 (with 5 being that you really enjoyed the game and 1 that you really didn't enjoy it).
+You can press the "Home" button to navigate back to the home screen. 
+You can press the "Leaderboard" button to navigate to the Leaderboard screen.
+As is the case in all screens, you can toggle the music on and off by clicking on the music note in the top right corner of the screen.
+You can also choose to navigate to the previous screen by pressing the arrow in the top left section of the screen.
+
+## Leaderboard screen
+The leaderboard shows the username, distance and points of the top 3 users based on number of points.
+As is the case in all screens, you can toggle the music on and off by clicking on the music note in the top right corner of the screen.
+You can also choose to navigate to the previous screen by pressing the arrow in the top left section of the screen.
