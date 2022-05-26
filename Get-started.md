@@ -18,8 +18,8 @@ Green garbage modified world can be downloaded [here](...)
 Once the system image has been downloaded, press "Next" and then on the next page press "Finish".
 
 ### Modding and SMCE
-1. Windows users: press windows symbol + R. Type %appdata% and press enter. Locate Godot\app_userdata\SMCE\mods and copy paste the downloaded PCK file from step 4 in the prerequisites in here.
-   Mac users:
+1. Windows users: press windows symbol + R. Type %appdata% and press enter. Locate Godot\app_userdata\SMCE\mods and copy paste the downloaded PCK file from step 4 in prerequisites section here.
+Mac users:
 2. Start SMCE Godot. Press the plus symbol. Select "Add New". Locate the "group-07" folder, open it and then go in to the folder named "arduino" and then in to the folder named "smartcar". From here you select the file named "smartcar.ino" and press "Open". You then select the file path and press the "Select" button. You now press the "Compile" button. Once compilation is completed, you press "Start". 
 3. Load the modified green garbage world by clicking in the top left corner inside SMCE Godot and you will see the world option. Instead of playground/Playground choose example/Example.
 
