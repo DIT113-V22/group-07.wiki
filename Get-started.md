@@ -6,7 +6,7 @@ Mosquitto MQTT can be downloaded [here](https://mosquitto.org/download/).
 
 Android Studio can be downloaded [here](https://developer.android.com/studio).
 
-GreenGarbage modified world can be downloaded [here](...)
+Green garbage modified world can be downloaded [here](...)
 
 ## Guide
 
