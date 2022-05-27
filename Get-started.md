@@ -32,5 +32,6 @@ Now go back to Android Studio and run the application by using the command Shift
 
 ### Modding Credits
 [Objects](https://free3d.com/user/tyrosmith)
+
 [Trees](https://www.turbosquid.com/Search/Artists/Mykhailo-Ohorodnichuk)
 
