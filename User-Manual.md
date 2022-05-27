@@ -58,7 +58,9 @@ As is the case in all screens, you can toggle the music on and off by clicking o
 You can also choose to navigate to the previous screen by pressing the arrow in the top left section of the screen.
 
 ## Summary screen
-*Picture of summary screen*
+
+<img width="500" src="https://user-images.githubusercontent.com/91566171/170675823-1aa2a424-400a-4cdd-9f30-418fecd01f53.png">
+
 In this page you can save your progress, which essentially means saving the distance and points a long with a name and review that you need to type in.
 The name can be no longer than 5 letters and the review has to be a number between 1 and 5 (with 5 being that you really enjoyed the game and 1 that you really didn't enjoy it).
 You can press the "Home" button to navigate back to the home screen. 
