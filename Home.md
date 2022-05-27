@@ -67,6 +67,8 @@ Special thanks to all the creators, advisors and helpers out there. From the obj
 
 [Barrel](https://free3d.com/user/veltuim93)
 
+[Land Objects](https://www.turbosquid.com/Search/Artists/Juno-Huang)
+
 [Can](https://free3d.com/user/rennancarlos)
 
 [Misc Objects](https://free3d.com/user/printable_models)
