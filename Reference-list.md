@@ -74,6 +74,10 @@ World and terrain created in blender by Group 07
 <a href="https://www.pngwing.com/en/free-png-ztidf/download">Trash by Pngwing</a>
 
 
+<img width="70" src="https://user-images.githubusercontent.com/91566171/170677098-b1086b42-513c-4dd2-b0fa-08ec547f84a4.png">
+
+<a href="https://pngtree.com/freepng/flat-cartoon-mother-earth-day-heal-the-planet-god-hug-world-with-flowers_5900122.html">Mother earth by Vectors</a>
+
 ***
 
 
