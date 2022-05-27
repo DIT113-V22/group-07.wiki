@@ -1,15 +1,20 @@
 ## Home screen
-*Picture of home screen*
+
+<img width="500" src="https://user-images.githubusercontent.com/91566171/170662722-c1ff67b4-ff50-4076-9c97-e67093b2f4b7.png">
+
 In this screen you can press the hamburger menu to the top left of the screen (or slide your finger from left to right) to access the navigation drawer.
 You can toggle music on and off by pressing the music note to the top left of the screen. 
 You can also press "START" to go to the next screen.
 
 ## Navigation drawer
-*Picture of navigation drawer* 
+
 From here you can navigate to four different screens as will be shown below: "About us", "Uns Sustainable Development", "Contact us", "Users reviews".
 
 ## About us
-*Picture of about us screen*
+
+<img width="500" src="https://user-images.githubusercontent.com/91566171/170663168-963e8beb-8d14-4acf-9725-dcb8432f6da9.png">
+
+
 In this screen you can read about our project and if you press "GITHUB - GROUP 7" a browser will open and you will be directed to our github repository.
 
 ## UNs Sustainable Development
