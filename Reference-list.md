@@ -1,5 +1,8 @@
 ### GARBAGE TRUCK Source:
 
+Special thanks to all the creators, advisors and helpers out there. From the object digging online, TA's to the creators of SMCE!
+
+
 <img width="70" src="https://user-images.githubusercontent.com/91566171/168888859-12363db4-6d77-4f83-9af1-c1130cf7bb5d.png">
 <a href="https://www.kenney.nl/assets/car-kit">Garbage car kit by Kenny</a>
 
@@ -19,6 +22,29 @@
 
 ***
 
+### MODDING Source:
+
+[Nature](https://free3d.com/user/tyrosmith)
+
+[Trees](https://www.turbosquid.com/Search/Artists/Mykhailo-Ohorodnichuk)
+
+[Cup](https://free3d.com/user/3dhaupt)
+
+[Barrel](https://free3d.com/user/veltuim93)
+
+[Land Objects](https://www.turbosquid.com/Search/Artists/Juno-Huang)
+
+[Can](https://free3d.com/user/rennancarlos)
+
+[Misc Objects](https://free3d.com/user/printable_models)
+
+[Textures](https://polyhaven.com/textures/terrain)
+
+[SMCE Mod Example](https://github.com/RuthgerD/smcegd_mod_example)
+
+World and terrain created in blender by Group 07
+
+***
 
 ### MUSIC Source:
 
