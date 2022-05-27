@@ -1,6 +1,7 @@
-### GARBAGE TRUCK Source:
-
 Special thanks to all the creators, advisors and helpers out there. From the object digging online, TA's to the creators of SMCE!
+
+
+### GARBAGE TRUCK Source:
 
 
 <img width="70" src="https://user-images.githubusercontent.com/91566171/168888859-12363db4-6d77-4f83-9af1-c1130cf7bb5d.png">
