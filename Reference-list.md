@@ -22,7 +22,7 @@ Special thanks to all the creators, advisors and helpers out there. From the obj
 
 ***
 
-### MODDING Source:
+### MODDING Credits:
 
 [Nature](https://free3d.com/user/tyrosmith)
 
