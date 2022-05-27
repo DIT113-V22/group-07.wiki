@@ -20,7 +20,7 @@ In this screen you can read about UNs Sustainable Development Gaol 12. If you pr
 *Picture of Contact us page*
 In this screen you can see cartoon-like images of the developers involved in making this project along with names and e-mail adresses. If you press on one of the e-mail adresses with Gmail installed on your device, this will prompt Gmail to open a new e-mail with the selected e-mail listed as the recipient.
 
-## Users reviews
+## User reviews
 *Picture of Users reviews*
 In this page you can see some of the reviews that users have submitted. You will see their username a long with the review (review scores range from 1 to 5).
 
