@@ -1,7 +1,7 @@
-Special thanks to all the creators, advisors and helpers out there. From the object digging online, TA's to the creators of SMCE!
+_👏 Special thanks to all the creators, advisors and helpers out there. From the object digging online, TA's to the creators of SMCE!_
+***
 
-
-### GARBAGE TRUCK Source:
+### GARBAGE TRUCK Credit:
 
 
 <img width="70" src="https://user-images.githubusercontent.com/91566171/168888859-12363db4-6d77-4f83-9af1-c1130cf7bb5d.png">
@@ -10,14 +10,14 @@ Special thanks to all the creators, advisors and helpers out there. From the obj
 
 ***
 
-### ANIMATION Source:
+### ANIMATION Credit:
 
 <a href="https://lottiefiles.com/67230-trophy-winner">Trophy winner by Ronit Paul</a>
 
 ***
 
 
-### AVATAR Source:
+### AVATAR Credit:
 
 <a href="https://getavataaars.com/">Avataaars generator</a>
 
@@ -47,14 +47,14 @@ World and terrain created in blender by Group 07
 
 ***
 
-### MUSIC Source:
+### MUSIC Credits:
 
 <a href="https://www.bensound.com/bensound-music/bensound-ukulele.mp3">Ukulele by Bensound music</a>
 
 ***
 
 
-### IMAGE /VECTOR Source:
+### IMAGE /VECTOR Credits:
 
 <img width="30" src="https://user-images.githubusercontent.com/91566171/168877861-90f43dcb-a4ce-428a-9087-ed0ce8f8d0bf.png">
 
@@ -81,7 +81,7 @@ World and terrain created in blender by Group 07
 ***
 
 
-### TEXT Source:
+### TEXT Credits:
 
 **Recycling information text**
 Retrieved 2021-05-17
