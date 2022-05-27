@@ -55,7 +55,7 @@ A world where there is trash lingering all over our streets, nature and homes. I
 [Sound](https://github.com/DIT113-V22/group-07/wiki/Sound)
 
 
-### Modding Credits
+## Credits:
 
 [Nature](https://free3d.com/user/tyrosmith)
 
@@ -69,8 +69,10 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 [Misc Objects](https://free3d.com/user/printable_models)
 
-[Textures ](https://polyhaven.com/textures/terrain)
+[Textures](https://polyhaven.com/textures/terrain)
 
-World and terrain created in blender by Group 07
+[SMCE Mod Example](https://github.com/RuthgerD/smcegd_mod_example)
+
+[SMCE Mod Example](https://www.kenney.nl/assets/car-kit)World and terrain created in blender by Group 07
 
 
