@@ -55,10 +55,22 @@ A world where there is trash lingering all over our streets, nature and homes. I
 [Sound](https://github.com/DIT113-V22/group-07/wiki/Sound)
 
 
+### Modding Credits
 
+[Nature](https://free3d.com/user/tyrosmith)
 
+[Trees](https://www.turbosquid.com/Search/Artists/Mykhailo-Ohorodnichuk)
 
+[Cup](https://free3d.com/user/3dhaupt)
 
+[Barrel](https://free3d.com/user/veltuim93)
 
+[Can](https://free3d.com/user/rennancarlos)
+
+[Misc Objects](https://free3d.com/user/printable_models)
+
+[Textures ](https://polyhaven.com/textures/terrain)
+
+World and terrain created in blender by Group 07
 
 
