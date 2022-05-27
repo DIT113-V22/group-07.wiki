@@ -45,4 +45,4 @@ Now go back to Android Studio and run the application by using the command Shift
 
 [Textures ](https://polyhaven.com/textures/terrain)
 
-World and terrain created in blender by Umair Irshad
+World and terrain created in blender by Group 07
