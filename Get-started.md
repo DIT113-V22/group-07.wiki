@@ -30,19 +30,4 @@ Mac users: go to Library/ApplicationSupport/Godot/app_userdata/SMCE/mods and pla
 ### Run the application
 Now go back to Android Studio and run the application by using the command Shift + F10.
 
-### Modding Credits
-[Nature](https://free3d.com/user/tyrosmith)
 
-[Trees](https://www.turbosquid.com/Search/Artists/Mykhailo-Ohorodnichuk)
-
-[Cup](https://free3d.com/user/3dhaupt)
-
-[Barrel](https://free3d.com/user/veltuim93)
-
-[Can](https://free3d.com/user/rennancarlos)
-
-[Misc Objects](https://free3d.com/user/printable_models)
-
-[Textures ](https://polyhaven.com/textures/terrain)
-
-World and terrain created in blender by Group 07
