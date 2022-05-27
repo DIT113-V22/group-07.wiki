@@ -15,14 +15,16 @@ From here you can navigate to four different screens as will be shown below: "Ab
 <img width="500" src="https://user-images.githubusercontent.com/91566171/170663168-963e8beb-8d14-4acf-9725-dcb8432f6da9.png">
 
 
-In this screen you can read about our project and if you press "GITHUB - GROUP 7" a browser will open and you will be directed to our github repository.
+In this screen you can read about our project and if you press "GITHUB - GROUP 7" a browser will open and you will be directed to our GitHub repository.
 
 ## UNs Sustainable Development
 *Picture of UNs Sustainable Development*
 In this screen you can read about UNs Sustainable Development Gaol 12. If you press on the button which reads "Read more: UNs SDGS - Goal 12" a browser will open and you will be directed to a website belonging to the United Nations which provides information related to Goal number 12.
 
 ## Contact us
-*Picture of Contact us page*
+
+<img width="500" src="https://user-images.githubusercontent.com/91566171/170672635-4f5c0409-459c-44c7-9739-b018d5b3c82c.png">
+
 In this screen you can see cartoon-like images of the developers involved in making this project along with names and e-mail adresses. If you press on one of the e-mail adresses with Gmail installed on your device, this will prompt Gmail to open a new e-mail with the selected e-mail listed as the recipient.
 
 ## User reviews
