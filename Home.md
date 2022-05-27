@@ -57,6 +57,8 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 ## Credits:
 
+Special thanks to all the creators, advisors and helpers out there. From the object digging online, TA's to the creators of SMCE!
+
 [Nature](https://free3d.com/user/tyrosmith)
 
 [Trees](https://www.turbosquid.com/Search/Artists/Mykhailo-Ohorodnichuk)
@@ -73,6 +75,8 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 [SMCE Mod Example](https://github.com/RuthgerD/smcegd_mod_example)
 
-[SMCE Mod Example](https://www.kenney.nl/assets/car-kit)World and terrain created in blender by Group 07
+[Truck](https://www.kenney.nl/assets/car-kit)
+
+World and terrain created in blender by Group 07
 
 
