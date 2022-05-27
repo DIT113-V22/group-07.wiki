@@ -39,10 +39,11 @@ You can also choose to navigate to the previous screen by pressing the arrow in 
 ## Game screen
 *Picture of game screen*
 In the top section of the screen you will be able to see the truck from a third person view.
-Right below this to the left you can toggle "Avoid Obstacle" on and off. If you have this on it will automatically stop and turn if you get too close to an obstacle. If it is turned off you may crash in to obstacles!
+Right below this to the left you can toggle "Avoid Obstacle" on and off. If you have this on it will automatically stop and turn if you get too close to an obstacle and not collect trash. If it is turned off you may crash in to obstacles!
 Immediately to the right of "Avoid Obstacle" is the blinkers which blink if the truck is moving backwards. 
 To the right of the blinkers you can press "Save" to navigate to the next screen where you can save your progress.
-Below these you will be able to see the speed of the truck measured in kilometers per hour, the distance measured in meters and how many pieces of garbage you have collected. How much garbage you have collected will in the coming screens be referred to as points.
+Below these you will be able to see the speed of the truck measured in kilometers per hour, the distance is measured in meters and how many pieces of garbage you have collected. How much garbage you have collected will in the coming screens be referred to as points.
+The truck uses an infrared sensor attached to the front centre to detect objects. It will count trash after it has collided with a distance of 0. Some acceleration is required to collect certain trash but after collision and count, it should disappear.
 You will also see navigation buttons which allow you to drive forward, backwards, left and right.
 As is the case in all screens, you can toggle the music on and off by clicking on the music note in the top right corner of the screen.
 You can also choose to navigate to the previous screen by pressing the arrow in the top left section of the screen.
