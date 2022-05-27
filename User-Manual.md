@@ -33,7 +33,9 @@ In this screen you can read about UNs Sustainable Development Gaol 12. If you pr
 In this screen you can see cartoon-like images of the developers involved in making this project along with names and e-mail adresses. If you press on one of the e-mail adresses with Gmail installed on your device, this will prompt Gmail to open a new e-mail with the selected e-mail listed as the recipient.
 
 ## User reviews
-*Picture of Users reviews*
+
+<img width="500" src="https://user-images.githubusercontent.com/91566171/170707269-a63a61b5-173c-4aae-a52f-fee26aea1d14.png">
+
 In this page you can see some of the reviews that users have submitted. You will see their username a long with the review (review scores range from 1 to 5).
 
 ## Introduction screen
@@ -46,7 +48,9 @@ As is the case in all screens, you can toggle the music on and off by clicking o
 You can also choose to navigate to the previous screen by pressing the arrow in the top left section of the screen.
 
 ## Game screen
-*Picture of game screen*
+
+<img width="500" src="https://user-images.githubusercontent.com/91566171/170707032-2554f911-3d54-4cdd-b6aa-cd9cff7bd46a.png">
+
 In the top section of the screen you will be able to see the truck from a third person view.
 Right below this to the left you can toggle "Avoid Obstacle" on and off. If you have this on it will automatically stop and turn if you get too close to an obstacle and not collect trash. If it is turned off you may crash in to obstacles!
 Immediately to the right of "Avoid Obstacle" is the blinkers which blink if the truck is moving backwards. 
@@ -69,6 +73,9 @@ As is the case in all screens, you can toggle the music on and off by clicking o
 You can also choose to navigate to the previous screen by pressing the arrow in the top left section of the screen.
 
 ## Leaderboard screen
+
+<img width="500" src="https://user-images.githubusercontent.com/91566171/170706922-7cfd4ab2-fb77-4859-8ca6-541e63e14b6b.png">
+
 The leaderboard shows the username, distance and points of the top 3 users based on number of points.
 As is the case in all screens, you can toggle the music on and off by clicking on the music note in the top right corner of the screen.
 You can also choose to navigate to the previous screen by pressing the arrow in the top left section of the screen.
