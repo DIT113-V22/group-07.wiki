@@ -8,6 +8,8 @@ You can also press "START" to go to the next screen.
 
 ## Navigation drawer
 
+<img width="500" src="https://user-images.githubusercontent.com/91566171/170673735-99c926b4-182d-4d47-b4b3-04229e90c233.png">
+
 From here you can navigate to four different screens as will be shown below: "About us", "Uns Sustainable Development", "Contact us", "Users reviews".
 
 ## About us
@@ -18,7 +20,10 @@ From here you can navigate to four different screens as will be shown below: "Ab
 In this screen you can read about our project and if you press "GITHUB - GROUP 7" a browser will open and you will be directed to our GitHub repository.
 
 ## UNs Sustainable Development
-*Picture of UNs Sustainable Development*
+
+<img width="500" src="https://user-images.githubusercontent.com/91566171/170673836-daf6f7b2-9529-45a2-9ce0-f4c2e4e58d9f.png">
+
+
 In this screen you can read about UNs Sustainable Development Gaol 12. If you press on the button which reads "Read more: UNs SDGS - Goal 12" a browser will open and you will be directed to a website belonging to the United Nations which provides information related to Goal number 12.
 
 ## Contact us
@@ -32,7 +37,9 @@ In this screen you can see cartoon-like images of the developers involved in mak
 In this page you can see some of the reviews that users have submitted. You will see their username a long with the review (review scores range from 1 to 5).
 
 ## Introduction screen
-*Picture of introduction screen*
+
+<img width="500" src="https://user-images.githubusercontent.com/91566171/170674006-a7e1fd95-28ce-4e39-b633-0e6d57613f70.png">
+
 In this screen you can choose "PLAY" to move on to the next screen where you will be playing the game.
 If you select one of the icons (Food Waste, Glass, Metal, Plastic, Paper) this will prompt a pop-up to appear which contains information as to how to recycle the relevant item.
 As is the case in all screens, you can toggle the music on and off by clicking on the music note in the top right corner of the screen.
