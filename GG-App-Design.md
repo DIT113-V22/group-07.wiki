@@ -2,6 +2,8 @@ Summary
 --------------------------------------------------------------------------------------
 An app that gives the user clear understanding on how to use that app and provide icons that support the navigation within. 
 
+[Milestone](https://github.com/DIT113-V22/group-07/milestone/9)
+
 Functional Requirements
 ------------------------------------------------------------------------------------
 -The application shall follow design from Figma. (https://www.figma.com/file/cR7ygTGmUTop9I8AJuhddh/Figma-Mobile-Design?node-id=2%3A42)
