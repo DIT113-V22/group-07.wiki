@@ -2,6 +2,8 @@ Summary
 --------------------------------------------------------------------------------------
 An app that gives the user full control over all functionalities of the vehicle with multiple modes of driving. There will also be a speedometer, distance measure, camera feed and more!
 
+[Milestone](https://github.com/DIT113-V22/group-07/milestone/3)
+
 Functional Requirements
 ------------------------------------------------------------------------------------
 -The application shall display all the controls for vehicle movement.
