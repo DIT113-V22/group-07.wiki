@@ -4,6 +4,8 @@ An app that gives the user full control over all functionalities of the vehicle 
 
 [Milestone](https://github.com/DIT113-V22/group-07/milestone/3)
 
+As an app user, i want to be able to control all features of the vehicle so that i can learn about the environment around me in a realistic manner.
+
 Functional Requirements
 ------------------------------------------------------------------------------------
 -The application shall display all the controls for vehicle movement.
