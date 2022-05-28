@@ -14,7 +14,7 @@ Functional Requirements
 
 Non-Functional Requirements
 --------------------------------------------------------------------------------------
-- The game shall have an appropriate font and color to display the text.
+- The game shall have an appropriate font and coloUr to display the text.
 - The game shall illustrate the content concise and precise and related to that particular object. 
 
 --------------------------------------------------------------------------------------
