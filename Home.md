@@ -38,7 +38,7 @@ A world where there is trash lingering all over our streets, nature and homes. I
 
 ## Features:
 
-[Camera](https://github.com/DIT113-V22/group-07/milestone/2)
+[Camera](https://github.com/DIT113-V22/group-07/wiki/Camera)
 
 [Final Countdown](https://github.com/DIT113-V22/group-07/wiki/Final-Countdown)
 
