@@ -2,6 +2,8 @@ Summary
 --------------------------------------------------------------------------------------
 To present the game in a way that the user gets the maximum entertainment in addition to learning how important is it to recycle things and how we can improve our environment towards healthy living.
 
+[Milestone](https://github.com/DIT113-V22/group-07/milestone/6)
+
 Functional Requirements
 --------------------------------------------------------------------------------------
 - The game shall display the text about how navigations work on the screen.
