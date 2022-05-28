@@ -4,6 +4,8 @@ To present the game in a way that the user gets the maximum entertainment in add
 
 [Milestone](https://github.com/DIT113-V22/group-07/milestone/8)
 
+As an app user, i want to learn about the different types of waste and what harms it has on the environment so that i can start to act and raise awareness.
+
 Functional Requirements
 --------------------------------------------------------------------------------------
 - The game shall display the text about how navigations work on the screen.
