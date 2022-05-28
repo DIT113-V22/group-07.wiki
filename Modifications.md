@@ -1,6 +1,6 @@
 Summary
 ---------
-Creating a custom modded vehicle in the form of a truck that has the ability to make objects disappear as it drives over them. Also creating customised objects that can be added to the environment.
+Creating a custom modded vehicle in the form of a truck that has the  ability to make objects disappear as it drives over them. Also creating customised objects that can be added to the environment. This milestone is all about the theme of the game and the main functionality of the game logic. 
 
 Functional Requirements
 ------------------------
