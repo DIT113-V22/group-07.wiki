@@ -1,8 +1,10 @@
 Summary
 --------------
-This will be the process of organising all the documents, testing and finalising the product.
+This will be the process of going through the software, documents, files and all relevant as well as important information to understand each step that has been taken from start to finish of the project and to finalise the product.
 
 [Milestone](https://github.com/DIT113-V22/group-07/milestone/6)
+
+As an app user, i want to be able to read through the documentation so that i am ready to use the app without any interruptions.
 
 Functional Requirements
 -----------------------
