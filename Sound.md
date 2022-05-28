@@ -2,6 +2,8 @@ Summary
 --------------------------------------------------------------------------------------
 Giving the game life with each encounter the vehicle has, whether it's an obstacle or an object it comes into contact with, by adding background music and sound effects.
 
+[Milestone](https://github.com/DIT113-V22/group-07/milestone/4)
+
 Functional Requirements
 --------------------------------------------------------------------------------------
 -The user shall be able to listen to background music.
