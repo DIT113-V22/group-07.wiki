@@ -1,6 +1,6 @@
 Summary
 --------------------------------------------------------------------------------------
-An app that gives the user full control over all functionalities of the vehicle with multiple modes of driving. There will also be a speedometer, distance measure, camera feed and more!
+An app that gives the user full control over all functionalities of the vehicle which are easily readable and displayed on the game screen. There will be buttons created to drive the truck in all directions as well as being able to stop, turn on/off obstacle detection and information about speed/distance. 
 
 [Milestone](https://github.com/DIT113-V22/group-07/milestone/3)
 
@@ -28,9 +28,12 @@ Functional Requirements
 
 -The user shall be able to switch on/off obstacle avoiding.
 
+
 Non-Functional Requirements
 -------------------------------------------------------------------------------
 -The application shall be supported on Android devices.
 
--The application shall have a clean design, user friendly interface and a visually pleasing colors.
+-The application shall have a clean design, user friendly interface and a visually pleasing colours.
+
+-The features will be tested.
 
