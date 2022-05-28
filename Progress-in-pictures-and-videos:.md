@@ -28,7 +28,7 @@ Source from https://www.kenney.nl/assets/car-kit)
 ## Working drawer in Android Studio (2022-05-05)
 <img width="250" alt="Skärmavbild 2022-05-05 kl  02 00 11" src="https://user-images.githubusercontent.com/91566171/167777391-699ba3e4-2cc4-4412-b766-e408b464b068.png">
 
-## Speedomter displayed in km/h, speedometer icon added (2022-05-05)
+## Speedometer displayed in km/h, speedometer icon added (2022-05-05)
 <img width="250" alt="image" src="https://user-images.githubusercontent.com/102141705/167850948-88c27509-2327-41aa-90bd-ea7fa3bba8e2.png">
 
 ## Displaying text related to objects when truck interacts with them (2022-05-05)
