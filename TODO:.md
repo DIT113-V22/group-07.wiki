@@ -66,11 +66,11 @@
 
 ### 28th May
 
-- [ ] Finalize features specification
+- [x] Finalize features specification
 
-- [ ] Finalize README.md & Demo video
+- [x] Finalize README.md & Demo video
 
-- [ ] Provide a link to your README.md file.
+- [x] Provide a link to your README.md file.
 
 ### 4th June
 
