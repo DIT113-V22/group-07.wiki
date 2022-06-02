@@ -9,7 +9,7 @@ As an app user, i want to be able to have an easy and fun experience of navigati
 
 Functional Requirements
 ------------------------------------------------------------------------------------
--The application shall follow design from Figma. (https://www.figma.com/file/cR7ygTGmUTop9I8AJuhddh/Figma-Mobile-Design?node-id=2%3A42)
+-The application shall follow design created in [Figma](https://www.figma.com/file/cR7ygTGmUTop9I8AJuhddh/Figma-Mobile-Design?node-id=2%3A42)
 
 -The user shall be able to easy understand and move within the app.
 
